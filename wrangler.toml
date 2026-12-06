@@ -1,0 +1,9 @@
+name = "archv1-db-api"
+main = "worker/index.js"
+compatibility_date = "2025-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "archv1-db"
+database_id = "00000000-0000-4000-8000-000000000001"
+migrations_dir = "migrations"

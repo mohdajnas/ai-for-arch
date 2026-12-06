@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#f8f9ff;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'on-primary-fixed': '#131b2e', 'tertiary': '#000000', 'on-secondary-fixed': '#001f29', 'inverse-surface': '#213145', 'primary-container': '#131b2e', 'surface-container-highest': '#d3e4fe', 'surface-variant': '#d3e4fe', 'on-tertiary-fixed-variant': '#005236', 'outline-variant': '#c6c6cd', 'primary': '#000000', 'on-primary': '#ffffff', 'on-error': '#ffffff', 'tertiary-container': '#002113', 'secondary': '#006781', 'tertiary-fixed-dim': '#4edea3', 'secondary-container': '#8fdfff', 'on-primary-fixed-variant': '#3f465c', 'on-secondary-fixed-variant': '#004d62', 'error-container': '#ffdad6', 'on-secondary': '#ffffff', 'outline': '#76777d', 'on-error-container': '#93000a', 'surface-dim': '#cbdbf5', 'surface-container': '#e5eeff', 'on-background': '#0b1c30', 'on-tertiary-container': '#009668', 'inverse-primary': '#bec6e0', 'surface': '#f8f9ff', 'inverse-on-surface': '#eaf1ff', 'surface-bright': '#f8f9ff', 'on-tertiary': '#ffffff', 'surface-tint': '#565e74', 'on-primary-container': '#7c839b', 'surface-container-high': '#dce9ff', 'primary-fixed': '#dae2fd', 'on-surface': '#0b1c30', 'primary-fixed-dim': '#bec6e0', 'secondary-fixed-dim': '#81d1f0', 'surface-container-lowest': '#ffffff', 'on-tertiary-fixed': '#002113', 'on-surface-variant': '#45464d', 'surface-container-low': '#eff4ff', 'tertiary-fixed': '#6ffbbe', 'background': '#f8f9ff', 'secondary-fixed': '#b9eaff', 'error': '#ba1a1a', 'on-secondary-container': '#00647d' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'space-xs': '0.25rem', 'gutter-desktop': '1.5rem', 'space-2xl': '3rem', 'gutter': '1rem', 'margin-tablet': '1.5rem', 'margin': '1rem', 'space-xl': '2rem', 'space-sm': '0.5rem', 'space-md': '1rem', 'space-lg': '1.5rem', 'margin-desktop': '2.5rem' }, fontFamily: { 'headline-md': ['Plus Jakarta Sans'], 'headline-sm': ['Plus Jakarta Sans'], 'display-numeral-mobile': ['Plus Jakarta Sans'], 'body-md': ['Inter'], 'label-caps': ['Inter'], 'body-sm': ['Inter'], 'display-numeral': ['Plus Jakarta Sans'], 'headline-lg-mobile': ['Plus Jakarta Sans'], 'body-lg': ['Inter'], 'label-lg': ['Inter'], 'label-md': ['Inter'], 'headline-lg': ['Plus Jakarta Sans'] }, fontSize: { 'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '600' }], 'headline-sm': ['16px', { lineHeight: '24px', fontWeight: '600' }], 'display-numeral-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.025em', fontWeight: '800' }], 'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }], 'label-caps': ['10px', { lineHeight: '14px', letterSpacing: '0.08em', fontWeight: '700' }], 'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }], 'display-numeral': ['40px', { lineHeight: '48px', letterSpacing: '-0.03em', fontWeight: '800' }], 'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.015em', fontWeight: '700' }], 'body-lg': ['16px', { lineHeight: '26px', fontWeight: '400' }], 'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }], 'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.02em', fontWeight: '600' }], 'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '-0.02em', fontWeight: '700' }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col selection:bg-secondary-container"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="BuildCraft Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1W-fiCpjhw25sckCvjvKxcnLQJ-wXhdhih6HIFE9udmpwWnyyS83H1sO23EvDOzaqLNrdhJfq2wJPw5CVsMMSgsbban1ZNdYN31rAak5MdXZEEtfzrKAm4i0pXyDG0bGDEAq410nD1iZK6Wo77ljCBEiIEO-4BHay6EUFL6kYez37TLjROV8mUHqD6z7BiIcFmmqCXSREzbSnLJ9gc62yxo4gPQmfhyvZGLULG-BFL7mU1Ywyx5E0wy3g"/><div class="flex flex-col min-w-0"><span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider truncate">BuildCraft Residence</span><h1 class="font-headline-sm text-headline-sm text-on-surface truncate leading-tight">Project Specs</h1></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-secondary ring-2 ring-surface-container-lowest"></span></button><button aria-label="Homeowner Profile" class="w-11 h-11 flex items-center justify-center rounded-full hover:opacity-90 transition-opacity"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7z-HSF4rdhyOHxLBtNyV0KIECvWswkVQGJE8u7gMs6NRyhBbjFBiCtaHoW1Igp0PxtZ3I-AIrMVn2aVivvUyQY3B90bjjHOs4Eaov7QqK2Uc7Gxkrk8ZBnpqlrBrnfmTyh-tS14zotHaGg6F1T2_z5nZ4R81feM1exOE_jhAPmiazt8QTFsnZZLa-6kB1JdQ_VH66_or4Vr-HmdxpVN61ncIcmaHTJ2XnZfacytlSL4WKmBotKAZ1"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface px-gutter"><div class="flex flex-col w-full pb-8 space-y-5">
+<!-- Page Header Sub-strip -->
+<div class="flex flex-col space-y-1">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+        Active Build Site
+      </span>
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">REF: BC-2026-8841</span>
+</div>
+<div class="flex items-baseline justify-between pt-1">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Alex Residence</h2>
+<span class="font-label-md text-label-md text-secondary font-semibold">G+1 Luxury Villa</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">location_on</span>
+      Plot 42, Sector 8, Emerald Hills Valley
+    </p>
+</div>
+<!-- Hero Architectural Visual Preview -->
+<div class="relative w-full h-44 rounded-xl overflow-hidden shadow-sm">
+<div class="bg-cover bg-center w-full h-full" data-alt="Stunning 3D architectural render of a luxury modern biophilic minimalist villa featuring warm cedar slats, smooth light grey concrete, expansive glass walls reflecting lush greenery, and a tranquil infinity edge swimming pool under warm golden hour sunlight with high-end editorial lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAkbp1m7QH8BIwsQ_bfRMmgcKnFKLVBowM93j567cN6pUw2RbryO5b6WpkuA8RajEJQ34X_yvBbFwEei__drcYKZrywuojVVbn94kGSnTCggW0gA8_Hfm_Rymj-h0HyAiiUcRLgEEOuOJRY5BCkhtIpfi8o2-3yVyXCuv1zEnjzCeFia90i44A6tor53jSqv3wW26872fMyfgfJ8Q_dpGdUCHFIG40DZ0U2iezWQxMWw3rMKYvIa0Y3')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent flex flex-col justify-end p-4">
+<div class="flex items-center justify-between text-on-primary">
+<div>
+<span class="font-label-caps text-label-caps tracking-widest text-secondary-fixed opacity-90 uppercase">Architectural Style</span>
+<p class="font-headline-sm text-headline-sm font-semibold">Modern Biophilic Minimalist</p>
+</div>
+<button class="flex items-center gap-1 bg-surface-container-lowest/20 backdrop-blur-md px-3 py-1.5 rounded-full text-on-primary font-label-md text-label-md hover:bg-surface-container-lowest/30 transition-all active:scale-95" id="viewGalleryBtn">
+<span class="material-symbols-outlined text-[16px]">view_in_ar</span>
+<span>BIM Model</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Section 1: Project Specifications Card -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col space-y-4">
+<div class="flex items-center justify-between pb-2 border-none">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">architecture</span>
+</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Core Specifications</h3>
+</div>
+<span class="font-label-caps text-label-caps bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-semibold">Verified Spec</span>
+</div>
+<!-- Metrics Grid -->
+<div class="grid grid-cols-2 gap-2.5">
+<div class="bg-surface-container-low rounded-lg p-3 flex flex-col justify-between">
+<div class="flex items-center gap-1.5 text-on-surface-variant mb-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">square_foot</span>
+<span class="font-label-caps text-label-caps uppercase">Built-up Area</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface font-semibold">3,850 <span class="font-body-sm text-body-sm font-normal text-on-surface-variant">sq.ft</span></p>
+<span class="font-body-sm text-body-sm text-outline mt-0.5">G+1 Contemporary</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3 flex flex-col justify-between">
+<div class="flex items-center gap-1.5 text-on-surface-variant mb-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">pool</span>
+<span class="font-label-caps text-label-caps uppercase">Key Amenities</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface font-semibold">Private Pool</p>
+<span class="font-body-sm text-body-sm text-outline mt-0.5">Plus Home Theatre</span>
+</div>
+</div>
+<!-- Detailed Configuration List -->
+<div class="space-y-2.5 pt-1">
+<div class="flex items-center justify-between py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">bed</span>
+          Layout Configuration
+        </span>
+<span class="font-label-md text-label-md text-on-surface text-right font-medium">4 Bedrooms, 5 Baths</span>
+</div>
+<div class="flex items-center justify-between py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">calendar_today</span>
+          Commencement Date
+        </span>
+<span class="font-label-md text-label-md text-on-surface font-medium">15 Jan 2026</span>
+</div>
+<div class="flex items-center justify-between py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">flag</span>
+          Handover Target
+        </span>
+<div class="text-right">
+<span class="font-label-md text-label-md text-on-surface font-semibold block">20 Dec 2026</span>
+<span class="font-label-caps text-label-caps text-secondary font-bold">82 days remaining</span>
+</div>
+</div>
+</div>
+<!-- Schedule Countdown Indicator -->
+<div class="bg-surface-container rounded-lg p-3 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-secondary">timelapse</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Target Milestones On Track</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Zero structural delay recorded</span>
+</div>
+</div>
+<span class="font-label-caps text-label-caps font-bold px-2 py-1 rounded bg-secondary text-on-secondary">PACED</span>
+</div>
+</div>
+<!-- Section 2: Key Contacts / Project Team -->
+<div class="flex flex-col space-y-2.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Key Project Team</h3>
+</div>
+<span class="font-body-sm text-body-sm text-secondary font-semibold">3 Leads</span>
+</div>
+<div class="flex gap-3 overflow-x-auto pb-1 pt-0.5 no-scrollbar -mx-gutter px-gutter">
+<!-- Team Card 1: Principal PM -->
+<div class="flex-shrink-0 w-64 bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-start gap-3">
+<div class="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Professional headshot of Mark Sterling, a seasoned construction project manager in his 40s wearing a high-visibility slate vest and white protective architect helmet with a confident friendly smile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcjy57aL3MwWb0wJv7AOvoby1v3tdB0I2lwxuBzDFVRil-W1fLmdYmr41wjRXDBKWCBmJIQWNSEcKEyjHGWmURlNkj1KE5KXxKvfkdo0bhYSDz60wybIufL2gciEJlicq9396cQ6_5Y3bl_Cu866MXvfE3sVjbOq9PiKUBBeSwEABjrH50b00nKG1Dwqk1uh9VzGO7z0ypSbm6IzPUVOmv83_ODt7XZLtlQlq3uGtrkmWXTnJphP0p"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-tertiary-fixed-dim ring-2 ring-surface-container-lowest"></span>
+</div>
+<div class="min-w-0 flex-1">
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Mark Sterling</h4>
+<p class="font-body-sm text-body-sm text-secondary truncate">Principal Project Mgr</p>
+<span class="font-label-caps text-label-caps text-outline block mt-0.5">BuildCraft Prime</span>
+</div>
+</div>
+<div class="flex items-center gap-2 mt-3 pt-2.5">
+<a class="flex-1 flex items-center justify-center gap-1.5 py-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" href="tel:+1555019283">
+<span class="material-symbols-outlined text-[16px]">call</span>
+            Call
+          </a>
+<button class="flex-1 flex items-center justify-center gap-1.5 py-1.5 rounded-lg bg-primary text-on-primary hover:opacity-90 transition-opacity font-label-md text-label-md" onclick="simulateMessage('Mark Sterling')">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+            Chat
+          </button>
+</div>
+</div>
+<!-- Team Card 2: Lead Architect -->
+<div class="flex-shrink-0 w-64 bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-start gap-3">
+<div class="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Polished portrait of Sarah Lin, lead architect and interior designer holding blueprint roll in a modern architectural design studio with minimalist concrete background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgB7fHXDx_WaoHZKwxiln-IZ_MOpTQ3ABzOdVbzdJq7Cvxbk5CJ-TdXU0xQKwZbu9i5KIckfrCO1BJm-leVrjBTm5ZyrxTLpRWZKWCn5GOPk9rQbQ4VToN3vF2fboq0Z2eisPKXlVPp1LocjtE9Zb2qfw46gaBiQHKd7Asl4y6F6x3H3yDiEevF33IzDhguLM1A0E1bV1_B_M82xMDelrf_PnlvQ0WKViqHucnsnb7jTS9GDpsZtWn"/>
+</div>
+<div class="min-w-0 flex-1">
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Sarah Lin</h4>
+<p class="font-body-sm text-body-sm text-secondary truncate">Lead Architect &amp; Interiors</p>
+<span class="font-label-caps text-label-caps text-outline block mt-0.5">Studio Atelier</span>
+</div>
+</div>
+<div class="flex items-center gap-2 mt-3 pt-2.5">
+<a class="flex-1 flex items-center justify-center gap-1.5 py-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" href="tel:+1555019284">
+<span class="material-symbols-outlined text-[16px]">call</span>
+            Call
+          </a>
+<button class="flex-1 flex items-center justify-center gap-1.5 py-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" onclick="simulateMessage('Sarah Lin')">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+            Chat
+          </button>
+</div>
+</div>
+<!-- Team Card 3: Structural Engineer -->
+<div class="flex-shrink-0 w-64 bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-start gap-3">
+<div class="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Portrait of David Kumar, senior structural and quality engineer holding digital tablet on sunny residential construction site wearing safety glasses." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRNldzOi6Me3KKJyUiMicme4kQEh5ijH1TxRzd9b_V_sciH-YtdjlwUNc0PhzsCTzWwIEOCs5UtzgPoEKEUDEjnFZ7lTwe3nj35miHEX2bjbdCIeRcYedk4WUMb7eEaZzITTj5OJ0-vGkoJ3-t4jdDaEwsHCmGBm3ydjfqxPbH6Q5lSjH5uMyPqDpwaOkVBGRUn4ct4Wrg10m0Bd59Vx_ffcO6EFiQeDnhStQLwieA_YshpzyX-_m0"/>
+</div>
+<div class="min-w-0 flex-1">
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold truncate">David Kumar</h4>
+<p class="font-body-sm text-body-sm text-secondary truncate">Quality &amp; Structural Eng</p>
+<span class="font-label-caps text-label-caps text-outline block mt-0.5">Apex Engineering</span>
+</div>
+</div>
+<div class="flex items-center gap-2 mt-3 pt-2.5">
+<a class="flex-1 flex items-center justify-center gap-1.5 py-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" href="tel:+1555019285">
+<span class="material-symbols-outlined text-[16px]">call</span>
+            Call
+          </a>
+<button class="flex-1 flex items-center justify-center gap-1.5 py-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" onclick="simulateMessage('David Kumar')">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+            Chat
+          </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 3: Overall Project Progress (68% Completed) -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col space-y-4">
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-lg bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-[18px]">donut_large</span>
+</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Overall Progress</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">4 of 8 construction stages completed</p>
+</div>
+<div class="text-right">
+<span class="font-display-numeral-mobile text-display-numeral-mobile font-bold text-on-surface leading-none">68%</span>
+<span class="font-label-caps text-label-caps text-secondary font-bold block mt-0.5">ON SCHEDULE</span>
+</div>
+</div>
+<!-- Master Progress Track -->
+<div class="w-full bg-surface-container rounded-full h-3 overflow-hidden p-0.5">
+<div class="h-full rounded-full bg-gradient-to-r from-secondary to-tertiary-fixed-dim transition-all duration-700 ease-out" style="width: 68%;"></div>
+</div>
+<!-- Interactive Construction Stages Accordion -->
+<div class="space-y-2 pt-1" id="stagesContainer">
+<!-- Stage 1 -->
+<div class="rounded-lg bg-surface-container-low overflow-hidden transition-all duration-200">
+<button class="w-full px-3 py-2.5 flex items-center justify-between text-left" onclick="toggleStage(this)">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-6 h-6 rounded-full bg-tertiary-container flex items-center justify-center flex-shrink-0 text-on-tertiary-container">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</span>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold block truncate">1. Planning &amp; Approvals</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Completed 28 Jan • 100%</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline transition-transform duration-200 chevron-icon">expand_more</span>
+</button>
+<div class="stage-details hidden px-3 pb-3 pt-1 border-none bg-surface-container-lowest/60">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Architectural blueprints verified, green corridor clearances cleared, structural sign-off approved.</p>
+<div class="flex items-center gap-2 mt-2 font-label-caps text-label-caps text-secondary">
+<span class="material-symbols-outlined text-[14px]">assignment_turned_in</span>
+<span>Subcontractor: Urban Arch Solutions</span>
+</div>
+</div>
+</div>
+<!-- Stage 2 -->
+<div class="rounded-lg bg-surface-container-low overflow-hidden transition-all duration-200">
+<button class="w-full px-3 py-2.5 flex items-center justify-between text-left" onclick="toggleStage(this)">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-6 h-6 rounded-full bg-tertiary-container flex items-center justify-center flex-shrink-0 text-on-tertiary-container">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</span>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold block truncate">2. Excavation &amp; Foundation</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Completed 12 Feb • 100%</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline transition-transform duration-200 chevron-icon">expand_more</span>
+</button>
+<div class="stage-details hidden px-3 pb-3 pt-1 border-none bg-surface-container-lowest/60">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Raft foundation laid with anti-termite barrier treatment. Soil load testing cleared at 180 kPa.</p>
+<div class="flex items-center gap-2 mt-2 font-label-caps text-label-caps text-secondary">
+<span class="material-symbols-outlined text-[14px]">assignment_turned_in</span>
+<span>Subcontractor: Titan Geo Foundations</span>
+</div>
+</div>
+</div>
+<!-- Stage 3 -->
+<div class="rounded-lg bg-surface-container-low overflow-hidden transition-all duration-200">
+<button class="w-full px-3 py-2.5 flex items-center justify-between text-left" onclick="toggleStage(this)">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-6 h-6 rounded-full bg-tertiary-container flex items-center justify-center flex-shrink-0 text-on-tertiary-container">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</span>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold block truncate">3. RCC Superstructure</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Completed 18 Apr • 100%</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline transition-transform duration-200 chevron-icon">expand_more</span>
+</button>
+<div class="stage-details hidden px-3 pb-3 pt-1 border-none bg-surface-container-lowest/60">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Columns, beams, and first-floor reinforced slab curing completed. Cube compressive test: 32 MPa.</p>
+<div class="flex items-center gap-2 mt-2 font-label-caps text-label-caps text-secondary">
+<span class="material-symbols-outlined text-[14px]">assignment_turned_in</span>
+<span>Subcontractor: Apex ReadyMix</span>
+</div>
+</div>
+</div>
+<!-- Stage 4 -->
+<div class="rounded-lg bg-surface-container-low overflow-hidden transition-all duration-200">
+<button class="w-full px-3 py-2.5 flex items-center justify-between text-left" onclick="toggleStage(this)">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-6 h-6 rounded-full bg-tertiary-container flex items-center justify-center flex-shrink-0 text-on-tertiary-container">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</span>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold block truncate">4. Brickwork &amp; Masonry</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Completed 30 Jun • 100%</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline transition-transform duration-200 chevron-icon">expand_more</span>
+</button>
+<div class="stage-details hidden px-3 pb-3 pt-1 border-none bg-surface-container-lowest/60">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Autoclaved Aerated Concrete (AAC) blocks installed for thermal efficiency. Lintels and chases completed.</p>
+<div class="flex items-center gap-2 mt-2 font-label-caps text-label-caps text-secondary">
+<span class="material-symbols-outlined text-[14px]">assignment_turned_in</span>
+<span>Subcontractor: Prime Masonry Works</span>
+</div>
+</div>
+</div>
+<!-- Stage 5: In Progress (Active) -->
+<div class="rounded-lg bg-surface-container overflow-hidden transition-all duration-200 shadow-sm">
+<button class="w-full px-3 py-2.5 flex items-center justify-between text-left" onclick="toggleStage(this)">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-6 h-6 rounded-full bg-secondary-container flex items-center justify-center flex-shrink-0 text-on-secondary-container">
+<span class="material-symbols-outlined text-[14px] animate-spin">refresh</span>
+</span>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-on-surface font-bold truncate">5. Electrical &amp; Plumbing</span>
+<span class="font-label-caps text-label-caps bg-secondary text-on-secondary px-1.5 py-0.5 rounded font-bold">CURRENT</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary font-medium">In Progress • Target 10 Oct</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-bold text-secondary">65%</span>
+<span class="material-symbols-outlined text-[18px] text-outline transition-transform duration-200 chevron-icon rotate-180">expand_more</span>
+</div>
+</button>
+<!-- Expanded by default for current active phase -->
+<div class="stage-details px-3 pb-3 pt-1 border-none bg-surface-container-lowest/80">
+<div class="w-full bg-surface-container-high rounded-full h-1.5 my-2 overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 65%;"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Conduit piping in ceiling slabs finished. PEX water distribution manifolds underway on first-floor suites.</p>
+<div class="flex items-center justify-between mt-2.5">
+<span class="font-label-caps text-label-caps text-secondary font-semibold">Subcontractor: HydroVolt MEP</span>
+<button class="font-label-caps text-label-caps text-on-surface underline" onclick="event.stopPropagation(); alert('Subcontractor Inspection Log opened');">View Logs</button>
+</div>
+</div>
+</div>
+<!-- Stage 6: Flooring & Tiling -->
+<div class="rounded-lg bg-surface-container-low overflow-hidden transition-all duration-200">
+<button class="w-full px-3 py-2.5 flex items-center justify-between text-left" onclick="toggleStage(this)">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-6 h-6 rounded-full bg-surface-container flex items-center justify-center flex-shrink-0 text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px]">inventory_2</span>
+</span>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold block truncate">6. Flooring &amp; Tiling</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Material staged on site • 20%</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline transition-transform duration-200 chevron-icon">expand_more</span>
+</button>
+<div class="stage-details hidden px-3 pb-3 pt-1 border-none bg-surface-container-lowest/60">
+<div class="w-full bg-surface-container-high rounded-full h-1.5 my-2 overflow-hidden">
+<div class="bg-outline h-full rounded-full" style="width: 20%;"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Italian statuario marble and fluted porcelain tiles unloaded in climate-controlled garage storage.</p>
+<div class="flex items-center gap-2 mt-2 font-label-caps text-label-caps text-secondary">
+<span class="material-symbols-outlined text-[14px]">assignment_turned_in</span>
+<span>Subcontractor: Milano Surfacecraft</span>
+</div>
+</div>
+</div>
+<!-- Stage 7: Plaster & Painting -->
+<div class="rounded-lg bg-surface-container-low overflow-hidden opacity-85">
+<button class="w-full px-3 py-2.5 flex items-center justify-between text-left" onclick="toggleStage(this)">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-6 h-6 rounded-full bg-surface-container flex items-center justify-center flex-shrink-0 text-outline">
+<span class="material-symbols-outlined text-[14px]">format_paint</span>
+</span>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold block truncate">7. Plaster &amp; Painting</span>
+<span class="font-body-sm text-body-sm text-outline">Upcoming (Target: Nov 2026) • 0%</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline transition-transform duration-200 chevron-icon">expand_more</span>
+</button>
+<div class="stage-details hidden px-3 pb-3 pt-1 border-none bg-surface-container-lowest/60">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pre-application lime plaster primer scheduled immediately post electrical wall boxing inspection.</p>
+</div>
+</div>
+<!-- Stage 8: Fixtures & Handover -->
+<div class="rounded-lg bg-surface-container-low overflow-hidden opacity-75">
+<button class="w-full px-3 py-2.5 flex items-center justify-between text-left" onclick="toggleStage(this)">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-6 h-6 rounded-full bg-surface-container flex items-center justify-center flex-shrink-0 text-outline">
+<span class="material-symbols-outlined text-[14px]">key</span>
+</span>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold block truncate">8. Fixtures &amp; Handover</span>
+<span class="font-body-sm text-body-sm text-outline">Final Phase (Dec 2026) • 0%</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline transition-transform duration-200 chevron-icon">expand_more</span>
+</button>
+<div class="stage-details hidden px-3 pb-3 pt-1 border-none bg-surface-container-lowest/60">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Smart home hub calibration, landscape plant placement, and official client keys ceremony.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 4: Permits & Approvals Status -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col space-y-3.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Permits &amp; Approvals</h3>
+</div>
+<span class="font-label-caps text-label-caps text-on-tertiary-container bg-tertiary-container/30 px-2 py-0.5 rounded font-bold">4/4 Cleared</span>
+</div>
+<div class="space-y-2">
+<!-- Item 1 -->
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-5 h-5 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container flex-shrink-0">
+<span class="material-symbols-outlined text-[13px]">check</span>
+</span>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold block truncate">Municipal Sanction</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Doc #M-9921 • Valid till 2028</span>
+</div>
+</div>
+<span class="font-label-caps text-label-caps px-2 py-0.5 rounded font-bold bg-tertiary-container text-on-tertiary-container">APPROVED</span>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-5 h-5 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container flex-shrink-0">
+<span class="material-symbols-outlined text-[13px]">check</span>
+</span>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold block truncate">Structural Safety Certificate</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Earthquake Zone IV compliant</span>
+</div>
+</div>
+<span class="font-label-caps text-label-caps px-2 py-0.5 rounded font-bold bg-tertiary-container text-on-tertiary-container">VERIFIED</span>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-5 h-5 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container flex-shrink-0">
+<span class="material-symbols-outlined text-[13px]">bolt</span>
+</span>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold block truncate">Temporary Power Grid</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Meter #EB-44093-X</span>
+</div>
+</div>
+<span class="font-label-caps text-label-caps px-2 py-0.5 rounded font-bold bg-secondary-container text-on-secondary-container">ACTIVE</span>
+</div>
+<!-- Item 4 -->
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-5 h-5 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container flex-shrink-0">
+<span class="material-symbols-outlined text-[13px]">water_drop</span>
+</span>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold block truncate">Borewell &amp; Water Supply</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Hydro-tested 450 ft depth</span>
+</div>
+</div>
+<span class="font-label-caps text-label-caps px-2 py-0.5 rounded font-bold bg-secondary-container text-on-secondary-container">CONNECTED</span>
+</div>
+</div>
+<!-- Digital Vault Action Link -->
+<button class="w-full flex items-center justify-center gap-2 py-2.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-md text-label-md transition-colors mt-1" onclick="alert('Navigating to Encrypted Document Vault...');">
+<span class="material-symbols-outlined text-[18px]">folder_open</span>
+<span>Access Full Municipal Vault (14 PDFs)</span>
+</button>
+</div>
+</div>
+<script>
+  function toggleStage(btn) {
+    const parent = btn.closest('div');
+    const details = parent.querySelector('.stage-details');
+    const chevron = btn.querySelector('.chevron-icon');
+    
+    if (details.classList.contains('hidden')) {
+      details.classList.remove('hidden');
+      chevron.classList.add('rotate-180');
+    } else {
+      details.classList.add('hidden');
+      chevron.classList.remove('rotate-180');
+    }
+  }
+
+  function simulateMessage(name) {
+    alert('Opening direct client channel with ' + name + '...');
+  }
+
+  document.getElementById('viewGalleryBtn')?.addEventListener('click', () => {
+    alert('Loading 3D BIM Walkthrough viewer...');
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/85 backdrop-blur-xl shadow-[0_-2px_12px_rgba(15,23,42,0.04)]" data-active-classes="text-on-surface font-label-lg font-semibold [&amp;_.active-pill]:bg-surface-container-high [&amp;_.active-pill]:scale-100"><div class="h-16 px-space-xs flex items-center justify-around"><a class="group flex flex-col items-center justify-center flex-1 h-full min-w-[44px] text-on-surface-variant hover:text-on-surface transition-all" data-path="home-overview" href="#"><div class="active-pill relative flex items-center justify-center w-12 h-7 rounded-full transition-all duration-200"><span class="material-symbols-outlined text-[22px]">home</span></div><span class="font-label-md text-label-md mt-0.5 tracking-tight">Home</span></a><a aria-current="page" class="group flex flex-col items-center justify-center flex-1 h-full min-w-[44px] transition-all text-on-surface font-label-lg font-semibold [&amp;_.active-pill]:bg-surface-container-high [&amp;_.active-pill]:scale-100" data-path="project-specs" href="#"><div class="active-pill relative flex items-center justify-center w-12 h-7 rounded-full transition-all duration-200"><span class="material-symbols-outlined text-[22px]">domain</span></div><span class="font-label-md text-label-md mt-0.5 tracking-tight">Project</span></a><a class="group flex flex-col items-center justify-center flex-1 h-full min-w-[44px] text-on-surface-variant hover:text-on-surface transition-all" data-path="site-updates" href="#"><div class="active-pill relative flex items-center justify-center w-12 h-7 rounded-full transition-all duration-200"><span class="material-symbols-outlined text-[22px]">newspaper</span><span class="absolute top-1 right-2.5 w-1.5 h-1.5 rounded-full bg-secondary"></span></div><span class="font-label-md text-label-md mt-0.5 tracking-tight">Updates</span></a><a class="group flex flex-col items-center justify-center flex-1 h-full min-w-[44px] text-on-surface-variant hover:text-on-surface transition-all" data-path="budget-and-draws" href="#"><div class="active-pill relative flex items-center justify-center w-12 h-7 rounded-full transition-all duration-200"><span class="material-symbols-outlined text-[22px]">account_balance_wallet</span></div><span class="font-label-md text-label-md mt-0.5 tracking-tight">Payments</span></a><a class="group flex flex-col items-center justify-center flex-1 h-full min-w-[44px] text-on-surface-variant hover:text-on-surface transition-all" data-path="profile-settings" href="#"><div class="active-pill relative flex items-center justify-center w-12 h-7 rounded-full transition-all duration-200"><span class="material-symbols-outlined text-[22px]">manage_accounts</span></div><span class="font-label-md text-label-md mt-0.5 tracking-tight">Profile</span></a></div></nav></body></html>
